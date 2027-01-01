@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GGUF 模型文件安全扫描</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#1a1a1a}h1{font-size:2rem}.price{background:#f4f6f8;border-radius:12px;padding:20px}code{background:#eef;padding:2px 6px;border-radius:4px}</style></head>
+<body><h1>GGUF 模型文件安全扫描</h1><p>下载的 GGUF 模型先扫后用：解析文件头与元数据，查 chat template 注入、结构篡改、哈希不符，全程不加载模型。</p><h2>实测样例</h2><p><code>样例：干净文件 risk=low；模板藏注入话术的文件 risk=high 并定位到 tokenizer.chat_template。</code></p>
+<div class="price"><h2>价格</h2><p>工具免费开源；小团队模型入库扫描流程搭建 ¥499 起。</p><p>站内私信联系，说明你的情况即可。</p></div>
+<h2>诚实边界</h2><p>只查结构与元数据，不能证明模型行为安全；请只从可信来源下载并核对发布者哈希。</p></body></html>
